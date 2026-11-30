@@ -58,10 +58,75 @@ I'm an **AI Engineer, Data Analyst & Machine Learning practitioner** from Indone
 </div>
 
 ---
-
 ## Featured Projects
 
 <table>
+  <tr>
+    <td width="50%">
+      <h3 align="center">Cookie May</h3>
+      <p align="center">
+        <a href="https://github.com/7z1x/cookie-may">
+          <img src="https://img.shields.io/badge/VIEW_REPO-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
+        </a>
+      </p>
+      <p align="center">RAG chatbot for a clothing store. Store notes are chunked, embedded (gemini-embedding-2) and stored in PostgreSQL + pgvector; the top 3 chunks are sent to Gemini. Ships with Redis session/cache, WebSocket + REST endpoints, and a webhook that receives eval results.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+        <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Gemini-FF6F00?style=flat-square&logo=google&logoColor=white"/>
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">Agent Evaluation</h3>
+      <p align="center">
+        <a href="https://github.com/7z1x/agent-eval">
+          <img src="https://img.shields.io/badge/VIEW_REPO-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
+        </a>
+      </p>
+      <p align="center">LLM-as-a-judge evaluator for the Cookie May chatbot. Acts as a buyer over WebSocket, scores answers on accuracy / relevance / helpfulness / tone with Gemini, then posts results back via webhook. Ships with a calibrate tool tested against labelled examples.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/LLM_as_a_Judge-FF6F00?style=flat-square&logo=openai&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Gemini-FF6F00?style=flat-square&logo=google&logoColor=white"/>
+        <img src="https://img.shields.io/badge/WebSocket-6C63FF?style=flat-square&logo=websocket&logoColor=white"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3 align="center">Self-Healing Docs</h3>
+      <p align="center">
+        <a href="https://github.com/7z1x/self-healing-docs">
+          <img src="https://img.shields.io/badge/VIEW_REPO-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
+        </a>
+      </p>
+      <p align="center">GitHub Action that detects stale docs caused by code changes and auto-fixes them with Gemini. Compares AST chunks, builds a code-to-doc link graph (name heuristics + embedding cosine), then does three LLM passes: verify, repair (search-and-replace only), validate. Auto-fixes at confidence ≥ 0.85, otherwise flags for review.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Gemini-FF6F00?style=flat-square&logo=google&logoColor=white"/>
+        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+        <img src="https://img.shields.io/badge/ChromaDB-FF4081?style=flat-square&logo=chroma&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">BISINDO Sign Language Recognition</h3>
+      <p align="center">
+        <a href="https://github.com/7z1x/BISINDO-Image-Classification-Model">
+          <img src="https://img.shields.io/badge/VIEW_REPO-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
+        </a>
+      </p>
+      <p align="center">Computer vision model that recognizes BISINDO (Indonesian sign language) gestures. Supports one-hand and two-hand classification with a lightweight Streamlit UI and a full collect → dataset → train → inference pipeline.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+      </p>
+    </td>
+  </tr>
   <tr>
     <td width="50%">
       <h3 align="center">Multimodal Document Intelligence</h3>
@@ -70,89 +135,33 @@ I'm an **AI Engineer, Data Analyst & Machine Learning practitioner** from Indone
           <img src="https://img.shields.io/badge/VIEW_REPO-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
         </a>
       </p>
-      <p align="center">Multimodal AI pipeline that extracts and reasons over text, tables and images in documents. Combines OCR, layout understanding and vision-language models.</p>
+      <p align="center">Multimodal AI pipeline that extracts and reasons over text, tables and images in documents. Combines OCR (PaddleOCR PP-StructureV3), structured invoice extraction to a validated JSON schema, grounded Document RAG, and an agentic LangGraph workflow with verified page citations.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Multimodal-FF6F00?style=flat-square&logo=openai&logoColor=white"/>
-        <img src="https://img.shields.io/badge/VLM-6C63FF?style=flat-square&logo=huggingface&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PaddleOCR-3D5AFE?style=flat-square&logo=paddlepaddle&logoColor=white"/>
+        <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">Tacord</h3>
+      <h3 align="center">Telco Customer Churn Prediction</h3>
       <p align="center">
-        <a href="https://github.com/7z1x/Tacord">
+        <a href="https://github.com/7z1x/telco-customer-churn-analysis">
           <img src="https://img.shields.io/badge/VIEW_REPO-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
         </a>
       </p>
-      <p align="center">Generate time-synced TTML lyrics from YouTube or local audio using Whisper AI. Ships with a Flask Studio UI and a full CLI for automation.</p>
+      <p align="center">Analyzed 7,032 telco customers (26.58% churn, ~$1.67M/yr revenue at risk). Found a 15× churn gap between month-to-month and two-year contracts, built Logistic Regression / Random Forest / XGBoost baselines (prioritizing churn recall ~0.79), and shipped a Tableau retention dashboard.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">MLOps Pipeline</h3>
-      <p align="center">
-        <a href="https://github.com/7z1x/mlops-pipeline">
-          <img src="https://img.shields.io/badge/VIEW_REPO-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-      </p>
-      <p align="center">End-to-end MLOps workflow: experiment tracking, model registry, CI workflow, and reproducible training pipelines.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-        <img src="https://img.shields.io/badge/CI-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">Student Dropout Prediction</h3>
-      <p align="center">
-        <a href="https://github.com/7z1x/student-dropout-prediction">
-          <img src="https://img.shields.io/badge/VIEW_REPO-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-      </p>
-      <p align="center">XGBoost classifier (88.47% accuracy) that flags at-risk students early, paired with a Streamlit prototype and a Metabase business dashboard.</p>
-      <p align="center">
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
         <img src="https://img.shields.io/badge/XGBoost-189F2D?style=flat-square&logo=xgboost&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Metabase-509EE3?style=flat-square&logo=metabase&logoColor=white"/>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Indonesian Fake News Classifier</h3>
-      <p align="center">
-        <a href="https://github.com/7z1x/indonesian-fake-news-classifier">
-          <img src="https://img.shields.io/badge/VIEW_REPO-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-      </p>
-      <p align="center">NLP pipeline for detecting fake news in Bahasa Indonesia -- text preprocessing, TF-IDF embeddings, and comparative classifier evaluation.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/NLP-6C63FF?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">BISINDO: Sign Language Recognition</h3>
-      <p align="center">
-        <a href="https://github.com/7z1x/BISINDO-Image-Classification-Model">
-          <img src="https://img.shields.io/badge/VIEW_REPO-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-      </p>
-      <p align="center">Computer vision model that recognizes BISINDO (Indonesian sign language) gestures, trained with a CNN transfer-learning pipeline.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-        <img src="https://img.shields.io/badge/CNN-6C63FF?style=flat-square&logo=keras&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white"/>
       </p>
     </td>
   </tr>
 </table>
+
 
 ---
 
@@ -160,17 +169,16 @@ I'm an **AI Engineer, Data Analyst & Machine Learning practitioner** from Indone
 
 | Domain | Project | Highlights |
 |---|---|---|
+| LLM Tooling | [Tacord](https://github.com/7z1x/Tacord) | Whisper AI → time-synced TTML lyrics, Flask Studio + CLI |
+| Predictive Analytics | [student-dropout-prediction](https://github.com/7z1x/student-dropout-prediction) | XGBoost 88.47% accuracy, Streamlit + Metabase |
 | Predictive Analytics | [employee-attrition-prediction](https://github.com/7z1x/employee-attrition-prediction) | XGBoost + SMOTE, Metabase HR dashboard |
-| Business ML | [telco-customer-churn-analysis](https://github.com/7z1x/telco-customer-churn-analysis) | Churn prediction, EDA, classification |
-| Data Analytics | [spotify-music-trends-analysis](https://github.com/7z1x/spotify-music-trends-analysis) | Audio features, genre, popularity prediction |
+| MLOps | [mlops-pipeline](https://github.com/7z1x/mlops-pipeline) | Experiment tracking, model registry, reproducible training |
+| NLP | [indonesian-fake-news-classifier](https://github.com/7z1x/indonesian-fake-news-classifier) | TF-IDF embeddings, classifier comparison |
+| Data Analytics | [spotify-music-trends-analysis](https://github.com/7z1x/spotify-music-trends-analysis) | 114K tracks, audio features, popularity prediction |
 | Data Analytics | [food-delivery-customer-merchant-analysis](https://github.com/7z1x/food-delivery-customer-merchant-analysis) | Order value, promo, delivery performance |
 | Information Retrieval | [Gulugulu](https://github.com/7z1x/Gulugulu) | TF-IDF + Cosine Similarity food search engine |
 | Computer Vision | [image-classification-cnn](https://github.com/7z1x/image-classification-cnn) | CNN image classification |
-| NLP | [indonesian-sentiment-analysis](https://github.com/7z1x/indonesian-sentiment-analysis) | Indonesian sentiment classification |
 | Healthcare ML | [breast-cancer-prediction](https://github.com/7z1x/breast-cancer-prediction) | Binary classification, model comparison |
-| MLOps | [mlops-monitoring-logging](https://github.com/7z1x/mlops-monitoring-logging) | Model observability & logging |
-| Android | [github-user-explorer](https://github.com/7z1x/github-user-explorer) | Kotlin, Retrofit, MVVM |
-| Android | [story-app-android](https://github.com/7z1x/story-app-android) | Kotlin, DataStore, Lottie |
 
 ---
 
