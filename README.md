@@ -178,7 +178,7 @@ I'm an **AI Engineer, Data Analyst & Machine Learning practitioner** from Indone
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=7z1x&theme=aura&hide_border=true&background=0d1117&stroke=6C63FF&ring=6C63FF&fire=FF6347&currStreakLabel=6C63FF&sideLabels=c9d1d9&currStreakNum=c9d1d9&dates=555555&v=2" />
+<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=7z1x&theme=aura&hide_border=true&background=0d1117&stroke=6C63FF&ring=6C63FF&fire=FF6347&currStreakLabel=6C63FF&sideLabels=c9d1d9&currStreakNum=c9d1d9&dates=555555" />
 
   <br/>
 
