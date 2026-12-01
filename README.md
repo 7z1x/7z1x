@@ -8,16 +8,12 @@
 
 ## About Me
 
-> _"Data is the new oil, but insight is the refinery."_
-
 I'm an **AI Engineer, Data Analyst & Machine Learning practitioner** from Indonesia, turning complex data into products that drive business decisions. I build end-to-end machine learning systems -- from exploratory analysis and model training to deployed inference APIs and monitoring dashboards.
 
 - **Bangkit Academy 2023** -- Android Development Path Graduate
 - **Laskar AI 2025** -- AI & Machine Learning Graduate
 - Specialized in **EDA, Statistical Modeling & ML Classification**
 - Currently deep-diving into **Deep Learning, NLP & Multimodal AI**
-- Building end-to-end **Data Analytics & MLOps Pipelines**
-- Open to **collaborations** in AI, ML & Data Science
 - Reach me at **zulfahmi.office@gmail.com**
 
 ---
@@ -35,20 +31,15 @@ I'm an **AI Engineer, Data Analyst & Machine Learning practitioner** from Indone
 ![XGBoost](https://img.shields.io/badge/XGBoost-189F2D?style=for-the-badge&logo=xgboost&logoColor=white)
 
 #### Data Analytics & Visualization
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=metabase&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-76b5c5?style=for-the-badge&logo=python&logoColor=white)
 
 #### MLOps, Database & Cloud
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
 #### Dev Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -144,21 +135,6 @@ I'm an **AI Engineer, Data Analyst & Machine Learning practitioner** from Indone
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
       </p>
     </td>
-    <td width="50%">
-      <h3 align="center">Telco Customer Churn Prediction</h3>
-      <p align="center">
-        <a href="https://github.com/7z1x/telco-customer-churn-analysis">
-          <img src="https://img.shields.io/badge/VIEW_REPO-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-      </p>
-      <p align="center">Analyzed 7,032 telco customers (26.58% churn, ~$1.67M/yr revenue at risk). Found a 15× churn gap between month-to-month and two-year contracts, built Logistic Regression / Random Forest / XGBoost baselines (prioritizing churn recall ~0.79), and shipped a Tableau retention dashboard.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
-        <img src="https://img.shields.io/badge/XGBoost-189F2D?style=flat-square&logo=xgboost&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white"/>
-      </p>
-    </td>
   </tr>
 </table>
 
@@ -170,15 +146,9 @@ I'm an **AI Engineer, Data Analyst & Machine Learning practitioner** from Indone
 | Domain | Project | Highlights |
 |---|---|---|
 | LLM Tooling | [Tacord](https://github.com/7z1x/Tacord) | Whisper AI → time-synced TTML lyrics, Flask Studio + CLI |
-| Predictive Analytics | [student-dropout-prediction](https://github.com/7z1x/student-dropout-prediction) | XGBoost 88.47% accuracy, Streamlit + Metabase |
-| Predictive Analytics | [employee-attrition-prediction](https://github.com/7z1x/employee-attrition-prediction) | XGBoost + SMOTE, Metabase HR dashboard |
-| MLOps | [mlops-pipeline](https://github.com/7z1x/mlops-pipeline) | Experiment tracking, model registry, reproducible training |
-| NLP | [indonesian-fake-news-classifier](https://github.com/7z1x/indonesian-fake-news-classifier) | TF-IDF embeddings, classifier comparison |
 | Data Analytics | [spotify-music-trends-analysis](https://github.com/7z1x/spotify-music-trends-analysis) | 114K tracks, audio features, popularity prediction |
 | Data Analytics | [food-delivery-customer-merchant-analysis](https://github.com/7z1x/food-delivery-customer-merchant-analysis) | Order value, promo, delivery performance |
 | Information Retrieval | [Gulugulu](https://github.com/7z1x/Gulugulu) | TF-IDF + Cosine Similarity food search engine |
-| Computer Vision | [image-classification-cnn](https://github.com/7z1x/image-classification-cnn) | CNN image classification |
-| Healthcare ML | [breast-cancer-prediction](https://github.com/7z1x/breast-cancer-prediction) | Binary classification, model comparison |
 
 ---
 
