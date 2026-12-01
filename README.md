@@ -159,12 +159,11 @@ I'm an **AI Engineer, Data Analyst & Machine Learning practitioner** from Indone
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=7z1x&theme=aura&hide_border=true&background=0d1117&stroke=6C63FF&ring=6C63FF&fire=FF6347&currStreakLabel=6C63FF&sideLabels=c9d1d9&currStreakNum=c9d1d9&dates=555555" />
+<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=7z1x&theme=aura&hide_border=true&background=0d1117&stroke=6C63FF&ring=6C63FF&fire=FF6347&currStreakLabel=6C63FF&sideLabels=c9d1d9&currStreakNum=c9d1d9&dates=555555&v=2" />
 
   <br/>
 
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=7z1x&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7z1x&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&text_color=c9d1d9&langs_count=8" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7z1x&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&text_color=c9d1d9&langs_count=8" />
 
 </div>
 
