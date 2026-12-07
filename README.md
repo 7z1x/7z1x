@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:6C63FF&height=220&section=header&text=Zulfahmi%20M.%20Ardianto&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%7C%20Data%20Analytics%20%7C%20Machine%20Learning&descSize=18&descAlignY=55&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:6C63FF&height=220&section=header&text=Zulfahmi%20M.%20Ardianto&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer&descSize=18&descAlignY=55&descAlign=50" width="100%"/>
 
 </div>
 
@@ -8,11 +8,10 @@
 
 ## About Me
 
-I'm an **AI Engineer, Data Analyst & Machine Learning practitioner** from Indonesia, turning complex data into products that drive business decisions. I build end-to-end machine learning systems -- from exploratory analysis and model training to deployed inference APIs and monitoring dashboards.
+I'm an **AI Engineer** from Indonesia.
 
 - **Bangkit Academy 2023** -- Android Development Path Graduate
 - **Laskar AI 2025** -- AI & Machine Learning Graduate
-- Specialized in **EDA, Statistical Modeling & ML Classification**
 - Currently deep-diving into **Deep Learning, NLP & Multimodal AI**
 - Reach me at **zulfahmi.office@gmail.com**
 
@@ -158,13 +157,8 @@ I'm an **AI Engineer, Data Analyst & Machine Learning practitioner** from Indone
 ## GitHub Analytics
 
 <div align="center">
-
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=7z1x&theme=aura&hide_border=true&background=0d1117&stroke=6C63FF&ring=6C63FF&fire=FF6347&currStreakLabel=6C63FF&sideLabels=c9d1d9&currStreakNum=c9d1d9&dates=555555&v=2" />
-
-  <br/>
-
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7z1x&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&text_color=c9d1d9&langs_count=8" />
-
+  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=7z1x&theme=aura&hide_border=true&background=0d1117&stroke=6C63FF&ring=6C63FF&fire=FF6347&currStreakLabel=6C63FF&sideLabels=c9d1d9&currStreakNum=c9d1d9&dates=555555&v=2" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=7z1x&theme=tokyonight" />
 </div>
 
 ---
